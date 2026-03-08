@@ -1,0 +1,14 @@
+/home/thang/Documents/web-programming/courses/dotnet/CS23_ExtensionMethod/bin/Debug/net10.0/CS23_ExtensionMethod
+/home/thang/Documents/web-programming/courses/dotnet/CS23_ExtensionMethod/bin/Debug/net10.0/CS23_ExtensionMethod.deps.json
+/home/thang/Documents/web-programming/courses/dotnet/CS23_ExtensionMethod/bin/Debug/net10.0/CS23_ExtensionMethod.runtimeconfig.json
+/home/thang/Documents/web-programming/courses/dotnet/CS23_ExtensionMethod/bin/Debug/net10.0/CS23_ExtensionMethod.dll
+/home/thang/Documents/web-programming/courses/dotnet/CS23_ExtensionMethod/bin/Debug/net10.0/CS23_ExtensionMethod.pdb
+/home/thang/Documents/web-programming/courses/dotnet/CS23_ExtensionMethod/obj/Debug/net10.0/CS23_ExtensionMethod.GeneratedMSBuildEditorConfig.editorconfig
+/home/thang/Documents/web-programming/courses/dotnet/CS23_ExtensionMethod/obj/Debug/net10.0/CS23_ExtensionMethod.AssemblyInfoInputs.cache
+/home/thang/Documents/web-programming/courses/dotnet/CS23_ExtensionMethod/obj/Debug/net10.0/CS23_ExtensionMethod.AssemblyInfo.cs
+/home/thang/Documents/web-programming/courses/dotnet/CS23_ExtensionMethod/obj/Debug/net10.0/CS23_ExtensionMethod.csproj.CoreCompileInputs.cache
+/home/thang/Documents/web-programming/courses/dotnet/CS23_ExtensionMethod/obj/Debug/net10.0/CS23_ExtensionMethod.dll
+/home/thang/Documents/web-programming/courses/dotnet/CS23_ExtensionMethod/obj/Debug/net10.0/refint/CS23_ExtensionMethod.dll
+/home/thang/Documents/web-programming/courses/dotnet/CS23_ExtensionMethod/obj/Debug/net10.0/CS23_ExtensionMethod.pdb
+/home/thang/Documents/web-programming/courses/dotnet/CS23_ExtensionMethod/obj/Debug/net10.0/CS23_ExtensionMethod.genruntimeconfig.cache
+/home/thang/Documents/web-programming/courses/dotnet/CS23_ExtensionMethod/obj/Debug/net10.0/ref/CS23_ExtensionMethod.dll

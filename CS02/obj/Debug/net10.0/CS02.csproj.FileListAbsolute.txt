@@ -1,0 +1,14 @@
+/home/thang/Documents/web-programming/courses/dotnet/CS02/bin/Debug/net10.0/CS02
+/home/thang/Documents/web-programming/courses/dotnet/CS02/bin/Debug/net10.0/CS02.deps.json
+/home/thang/Documents/web-programming/courses/dotnet/CS02/bin/Debug/net10.0/CS02.runtimeconfig.json
+/home/thang/Documents/web-programming/courses/dotnet/CS02/bin/Debug/net10.0/CS02.dll
+/home/thang/Documents/web-programming/courses/dotnet/CS02/bin/Debug/net10.0/CS02.pdb
+/home/thang/Documents/web-programming/courses/dotnet/CS02/obj/Debug/net10.0/CS02.GeneratedMSBuildEditorConfig.editorconfig
+/home/thang/Documents/web-programming/courses/dotnet/CS02/obj/Debug/net10.0/CS02.AssemblyInfoInputs.cache
+/home/thang/Documents/web-programming/courses/dotnet/CS02/obj/Debug/net10.0/CS02.AssemblyInfo.cs
+/home/thang/Documents/web-programming/courses/dotnet/CS02/obj/Debug/net10.0/CS02.csproj.CoreCompileInputs.cache
+/home/thang/Documents/web-programming/courses/dotnet/CS02/obj/Debug/net10.0/CS02.dll
+/home/thang/Documents/web-programming/courses/dotnet/CS02/obj/Debug/net10.0/refint/CS02.dll
+/home/thang/Documents/web-programming/courses/dotnet/CS02/obj/Debug/net10.0/CS02.pdb
+/home/thang/Documents/web-programming/courses/dotnet/CS02/obj/Debug/net10.0/CS02.genruntimeconfig.cache
+/home/thang/Documents/web-programming/courses/dotnet/CS02/obj/Debug/net10.0/ref/CS02.dll

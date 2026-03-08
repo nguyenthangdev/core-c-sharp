@@ -1,0 +1,14 @@
+/home/thang/Documents/web-programming/courses/dotnet/CS29_Async_Await/bin/Debug/net10.0/CS29_Async_Await
+/home/thang/Documents/web-programming/courses/dotnet/CS29_Async_Await/bin/Debug/net10.0/CS29_Async_Await.deps.json
+/home/thang/Documents/web-programming/courses/dotnet/CS29_Async_Await/bin/Debug/net10.0/CS29_Async_Await.runtimeconfig.json
+/home/thang/Documents/web-programming/courses/dotnet/CS29_Async_Await/bin/Debug/net10.0/CS29_Async_Await.dll
+/home/thang/Documents/web-programming/courses/dotnet/CS29_Async_Await/bin/Debug/net10.0/CS29_Async_Await.pdb
+/home/thang/Documents/web-programming/courses/dotnet/CS29_Async_Await/obj/Debug/net10.0/CS29_Async_Await.GeneratedMSBuildEditorConfig.editorconfig
+/home/thang/Documents/web-programming/courses/dotnet/CS29_Async_Await/obj/Debug/net10.0/CS29_Async_Await.AssemblyInfoInputs.cache
+/home/thang/Documents/web-programming/courses/dotnet/CS29_Async_Await/obj/Debug/net10.0/CS29_Async_Await.AssemblyInfo.cs
+/home/thang/Documents/web-programming/courses/dotnet/CS29_Async_Await/obj/Debug/net10.0/CS29_Async_Await.csproj.CoreCompileInputs.cache
+/home/thang/Documents/web-programming/courses/dotnet/CS29_Async_Await/obj/Debug/net10.0/CS29_Async_Await.dll
+/home/thang/Documents/web-programming/courses/dotnet/CS29_Async_Await/obj/Debug/net10.0/refint/CS29_Async_Await.dll
+/home/thang/Documents/web-programming/courses/dotnet/CS29_Async_Await/obj/Debug/net10.0/CS29_Async_Await.pdb
+/home/thang/Documents/web-programming/courses/dotnet/CS29_Async_Await/obj/Debug/net10.0/CS29_Async_Await.genruntimeconfig.cache
+/home/thang/Documents/web-programming/courses/dotnet/CS29_Async_Await/obj/Debug/net10.0/ref/CS29_Async_Await.dll

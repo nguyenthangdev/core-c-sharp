@@ -1,0 +1,14 @@
+/home/thang/Documents/web-programming/courses/dotnet/CS12_String/bin/Debug/net10.0/CS12_String
+/home/thang/Documents/web-programming/courses/dotnet/CS12_String/bin/Debug/net10.0/CS12_String.deps.json
+/home/thang/Documents/web-programming/courses/dotnet/CS12_String/bin/Debug/net10.0/CS12_String.runtimeconfig.json
+/home/thang/Documents/web-programming/courses/dotnet/CS12_String/bin/Debug/net10.0/CS12_String.dll
+/home/thang/Documents/web-programming/courses/dotnet/CS12_String/bin/Debug/net10.0/CS12_String.pdb
+/home/thang/Documents/web-programming/courses/dotnet/CS12_String/obj/Debug/net10.0/CS12_String.GeneratedMSBuildEditorConfig.editorconfig
+/home/thang/Documents/web-programming/courses/dotnet/CS12_String/obj/Debug/net10.0/CS12_String.AssemblyInfoInputs.cache
+/home/thang/Documents/web-programming/courses/dotnet/CS12_String/obj/Debug/net10.0/CS12_String.AssemblyInfo.cs
+/home/thang/Documents/web-programming/courses/dotnet/CS12_String/obj/Debug/net10.0/CS12_String.csproj.CoreCompileInputs.cache
+/home/thang/Documents/web-programming/courses/dotnet/CS12_String/obj/Debug/net10.0/CS12_String.dll
+/home/thang/Documents/web-programming/courses/dotnet/CS12_String/obj/Debug/net10.0/refint/CS12_String.dll
+/home/thang/Documents/web-programming/courses/dotnet/CS12_String/obj/Debug/net10.0/CS12_String.pdb
+/home/thang/Documents/web-programming/courses/dotnet/CS12_String/obj/Debug/net10.0/CS12_String.genruntimeconfig.cache
+/home/thang/Documents/web-programming/courses/dotnet/CS12_String/obj/Debug/net10.0/ref/CS12_String.dll

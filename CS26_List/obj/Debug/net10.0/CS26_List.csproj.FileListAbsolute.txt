@@ -1,0 +1,14 @@
+/home/thang/Documents/web-programming/courses/dotnet/CS26_List/bin/Debug/net10.0/CS26_List
+/home/thang/Documents/web-programming/courses/dotnet/CS26_List/bin/Debug/net10.0/CS26_List.deps.json
+/home/thang/Documents/web-programming/courses/dotnet/CS26_List/bin/Debug/net10.0/CS26_List.runtimeconfig.json
+/home/thang/Documents/web-programming/courses/dotnet/CS26_List/bin/Debug/net10.0/CS26_List.dll
+/home/thang/Documents/web-programming/courses/dotnet/CS26_List/bin/Debug/net10.0/CS26_List.pdb
+/home/thang/Documents/web-programming/courses/dotnet/CS26_List/obj/Debug/net10.0/CS26_List.GeneratedMSBuildEditorConfig.editorconfig
+/home/thang/Documents/web-programming/courses/dotnet/CS26_List/obj/Debug/net10.0/CS26_List.AssemblyInfoInputs.cache
+/home/thang/Documents/web-programming/courses/dotnet/CS26_List/obj/Debug/net10.0/CS26_List.AssemblyInfo.cs
+/home/thang/Documents/web-programming/courses/dotnet/CS26_List/obj/Debug/net10.0/CS26_List.csproj.CoreCompileInputs.cache
+/home/thang/Documents/web-programming/courses/dotnet/CS26_List/obj/Debug/net10.0/CS26_List.dll
+/home/thang/Documents/web-programming/courses/dotnet/CS26_List/obj/Debug/net10.0/refint/CS26_List.dll
+/home/thang/Documents/web-programming/courses/dotnet/CS26_List/obj/Debug/net10.0/CS26_List.pdb
+/home/thang/Documents/web-programming/courses/dotnet/CS26_List/obj/Debug/net10.0/CS26_List.genruntimeconfig.cache
+/home/thang/Documents/web-programming/courses/dotnet/CS26_List/obj/Debug/net10.0/ref/CS26_List.dll

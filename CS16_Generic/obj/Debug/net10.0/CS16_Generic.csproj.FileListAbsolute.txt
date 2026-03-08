@@ -1,0 +1,14 @@
+/home/thang/Documents/web-programming/courses/dotnet/CS16_Generic/bin/Debug/net10.0/CS16_Generic
+/home/thang/Documents/web-programming/courses/dotnet/CS16_Generic/bin/Debug/net10.0/CS16_Generic.deps.json
+/home/thang/Documents/web-programming/courses/dotnet/CS16_Generic/bin/Debug/net10.0/CS16_Generic.runtimeconfig.json
+/home/thang/Documents/web-programming/courses/dotnet/CS16_Generic/bin/Debug/net10.0/CS16_Generic.dll
+/home/thang/Documents/web-programming/courses/dotnet/CS16_Generic/bin/Debug/net10.0/CS16_Generic.pdb
+/home/thang/Documents/web-programming/courses/dotnet/CS16_Generic/obj/Debug/net10.0/CS16_Generic.GeneratedMSBuildEditorConfig.editorconfig
+/home/thang/Documents/web-programming/courses/dotnet/CS16_Generic/obj/Debug/net10.0/CS16_Generic.AssemblyInfoInputs.cache
+/home/thang/Documents/web-programming/courses/dotnet/CS16_Generic/obj/Debug/net10.0/CS16_Generic.AssemblyInfo.cs
+/home/thang/Documents/web-programming/courses/dotnet/CS16_Generic/obj/Debug/net10.0/CS16_Generic.csproj.CoreCompileInputs.cache
+/home/thang/Documents/web-programming/courses/dotnet/CS16_Generic/obj/Debug/net10.0/CS16_Generic.dll
+/home/thang/Documents/web-programming/courses/dotnet/CS16_Generic/obj/Debug/net10.0/refint/CS16_Generic.dll
+/home/thang/Documents/web-programming/courses/dotnet/CS16_Generic/obj/Debug/net10.0/CS16_Generic.pdb
+/home/thang/Documents/web-programming/courses/dotnet/CS16_Generic/obj/Debug/net10.0/CS16_Generic.genruntimeconfig.cache
+/home/thang/Documents/web-programming/courses/dotnet/CS16_Generic/obj/Debug/net10.0/ref/CS16_Generic.dll

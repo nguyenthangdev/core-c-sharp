@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "MHeOAQF88f4=",
+  "success": true,
+  "projectFilePath": "/home/thang/Documents/web-programming/courses/dotnet/CS31_UsePackage/CS31_UsePackage.csproj",
+  "expectedPackageFiles": [
+    "/home/thang/.nuget/packages/newtonsoft.json/13.0.4/newtonsoft.json.13.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}

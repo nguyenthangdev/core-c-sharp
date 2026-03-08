@@ -1,0 +1,14 @@
+/home/thang/Documents/web-programming/courses/dotnet/CS32_Type_Attribute/bin/Debug/net10.0/CS32_Type_Attribute
+/home/thang/Documents/web-programming/courses/dotnet/CS32_Type_Attribute/bin/Debug/net10.0/CS32_Type_Attribute.deps.json
+/home/thang/Documents/web-programming/courses/dotnet/CS32_Type_Attribute/bin/Debug/net10.0/CS32_Type_Attribute.runtimeconfig.json
+/home/thang/Documents/web-programming/courses/dotnet/CS32_Type_Attribute/bin/Debug/net10.0/CS32_Type_Attribute.dll
+/home/thang/Documents/web-programming/courses/dotnet/CS32_Type_Attribute/bin/Debug/net10.0/CS32_Type_Attribute.pdb
+/home/thang/Documents/web-programming/courses/dotnet/CS32_Type_Attribute/obj/Debug/net10.0/CS32_Type_Attribute.GeneratedMSBuildEditorConfig.editorconfig
+/home/thang/Documents/web-programming/courses/dotnet/CS32_Type_Attribute/obj/Debug/net10.0/CS32_Type_Attribute.AssemblyInfoInputs.cache
+/home/thang/Documents/web-programming/courses/dotnet/CS32_Type_Attribute/obj/Debug/net10.0/CS32_Type_Attribute.AssemblyInfo.cs
+/home/thang/Documents/web-programming/courses/dotnet/CS32_Type_Attribute/obj/Debug/net10.0/CS32_Type_Attribute.csproj.CoreCompileInputs.cache
+/home/thang/Documents/web-programming/courses/dotnet/CS32_Type_Attribute/obj/Debug/net10.0/CS32_Type_Attribute.dll
+/home/thang/Documents/web-programming/courses/dotnet/CS32_Type_Attribute/obj/Debug/net10.0/refint/CS32_Type_Attribute.dll
+/home/thang/Documents/web-programming/courses/dotnet/CS32_Type_Attribute/obj/Debug/net10.0/CS32_Type_Attribute.pdb
+/home/thang/Documents/web-programming/courses/dotnet/CS32_Type_Attribute/obj/Debug/net10.0/CS32_Type_Attribute.genruntimeconfig.cache
+/home/thang/Documents/web-programming/courses/dotnet/CS32_Type_Attribute/obj/Debug/net10.0/ref/CS32_Type_Attribute.dll

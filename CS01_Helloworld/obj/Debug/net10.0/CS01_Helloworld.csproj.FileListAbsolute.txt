@@ -1,0 +1,14 @@
+/home/thang/Documents/web-programming/courses/dotnet/CS01_Helloworld/bin/Debug/net10.0/CS01_Helloworld
+/home/thang/Documents/web-programming/courses/dotnet/CS01_Helloworld/bin/Debug/net10.0/CS01_Helloworld.deps.json
+/home/thang/Documents/web-programming/courses/dotnet/CS01_Helloworld/bin/Debug/net10.0/CS01_Helloworld.runtimeconfig.json
+/home/thang/Documents/web-programming/courses/dotnet/CS01_Helloworld/bin/Debug/net10.0/CS01_Helloworld.dll
+/home/thang/Documents/web-programming/courses/dotnet/CS01_Helloworld/bin/Debug/net10.0/CS01_Helloworld.pdb
+/home/thang/Documents/web-programming/courses/dotnet/CS01_Helloworld/obj/Debug/net10.0/CS01_Helloworld.GeneratedMSBuildEditorConfig.editorconfig
+/home/thang/Documents/web-programming/courses/dotnet/CS01_Helloworld/obj/Debug/net10.0/CS01_Helloworld.AssemblyInfoInputs.cache
+/home/thang/Documents/web-programming/courses/dotnet/CS01_Helloworld/obj/Debug/net10.0/CS01_Helloworld.AssemblyInfo.cs
+/home/thang/Documents/web-programming/courses/dotnet/CS01_Helloworld/obj/Debug/net10.0/CS01_Helloworld.csproj.CoreCompileInputs.cache
+/home/thang/Documents/web-programming/courses/dotnet/CS01_Helloworld/obj/Debug/net10.0/CS01_Helloworld.dll
+/home/thang/Documents/web-programming/courses/dotnet/CS01_Helloworld/obj/Debug/net10.0/refint/CS01_Helloworld.dll
+/home/thang/Documents/web-programming/courses/dotnet/CS01_Helloworld/obj/Debug/net10.0/CS01_Helloworld.pdb
+/home/thang/Documents/web-programming/courses/dotnet/CS01_Helloworld/obj/Debug/net10.0/CS01_Helloworld.genruntimeconfig.cache
+/home/thang/Documents/web-programming/courses/dotnet/CS01_Helloworld/obj/Debug/net10.0/ref/CS01_Helloworld.dll

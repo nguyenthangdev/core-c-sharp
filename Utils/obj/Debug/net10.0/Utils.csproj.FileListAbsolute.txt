@@ -1,0 +1,11 @@
+/home/thang/Documents/web-programming/courses/dotnet/Utils/bin/Debug/net10.0/Utils.deps.json
+/home/thang/Documents/web-programming/courses/dotnet/Utils/bin/Debug/net10.0/Utils.dll
+/home/thang/Documents/web-programming/courses/dotnet/Utils/bin/Debug/net10.0/Utils.pdb
+/home/thang/Documents/web-programming/courses/dotnet/Utils/obj/Debug/net10.0/Utils.GeneratedMSBuildEditorConfig.editorconfig
+/home/thang/Documents/web-programming/courses/dotnet/Utils/obj/Debug/net10.0/Utils.AssemblyInfoInputs.cache
+/home/thang/Documents/web-programming/courses/dotnet/Utils/obj/Debug/net10.0/Utils.AssemblyInfo.cs
+/home/thang/Documents/web-programming/courses/dotnet/Utils/obj/Debug/net10.0/Utils.csproj.CoreCompileInputs.cache
+/home/thang/Documents/web-programming/courses/dotnet/Utils/obj/Debug/net10.0/Utils.dll
+/home/thang/Documents/web-programming/courses/dotnet/Utils/obj/Debug/net10.0/refint/Utils.dll
+/home/thang/Documents/web-programming/courses/dotnet/Utils/obj/Debug/net10.0/Utils.pdb
+/home/thang/Documents/web-programming/courses/dotnet/Utils/obj/Debug/net10.0/ref/Utils.dll
